@@ -6,3 +6,4 @@
 - [sessions/2026-09-30.md](sessions/2026-09-30.md): spec, build, CI, PRs #1 to #5, record-demo skill, multi-repo scan, HTML screenshot tests
 - [sessions/2026-10-01-token.md](sessions/2026-10-01-token.md): GitHub token support, env vars only, GitHub hosts only, rate-limit hint
 - [sessions/2026-10-01.md](sessions/2026-10-01.md): archive download replaces cloning, GitHub only, SSH URLs as HTTPS; sort by name, `s` toggle and HTML select; organization scan, archive cache
+- [sessions/2026-12-11.md](sessions/2026-12-11.md): nightly govulncheck needs Go 1.27.5 and x/net v0.64.0 (4 new advisories); #16 and #23 cover the rest
